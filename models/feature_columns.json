@@ -1,0 +1,42 @@
+{
+  "target": "failure_next_7_days",
+  "feature_columns": [
+    "machine_type",
+    "machine_age_years",
+    "running_hours",
+    "daily_operating_hours",
+    "temperature_celsius",
+    "vibration_mm_s",
+    "motor_current_amps",
+    "days_since_last_maintenance",
+    "previous_failure_count"
+  ],
+  "categorical": [
+    "machine_type"
+  ],
+  "numeric": [
+    "machine_age_years",
+    "running_hours",
+    "daily_operating_hours",
+    "temperature_celsius",
+    "vibration_mm_s",
+    "motor_current_amps",
+    "days_since_last_maintenance",
+    "previous_failure_count"
+  ],
+  "transformed_columns": [
+    "type__machine_type_Buttonhole Machine",
+    "type__machine_type_Cutting Machine",
+    "type__machine_type_Flatlock Machine",
+    "type__machine_type_Overlock Machine",
+    "type__machine_type_Single Needle Sewing Machine",
+    "numeric__machine_age_years",
+    "numeric__running_hours",
+    "numeric__daily_operating_hours",
+    "numeric__temperature_celsius",
+    "numeric__vibration_mm_s",
+    "numeric__motor_current_amps",
+    "numeric__days_since_last_maintenance",
+    "numeric__previous_failure_count"
+  ]
+}

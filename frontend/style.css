@@ -1,0 +1,69 @@
+[data-testid="stHeader"] { display:none; }
+.block-container { max-width:1220px; padding:1.4rem 2.5rem 2rem; }
+[data-testid="stForm"], .panel {
+  background:#fff; border:1px solid #dbe4e8; border-radius:17px;
+  padding:21px 24px; box-shadow:0 3px 6px #18374304;
+}
+[data-testid="stForm"] [data-testid="stVerticalBlock"] {gap:13px}
+[data-testid="stForm"] [data-testid="stWidgetLabel"] p {font-weight:550; color:#314d5b}
+[data-testid="stNumberInputContainer"], [data-baseweb="select"] > div {
+  border:1px solid #d6e2e7; border-radius:8px;
+}
+[data-testid="stFormSubmitButton"] button {min-height:44px; border-radius:9px;}
+[data-testid="stFormSubmitButton"] p {font-size:15px; font-weight:650}
+.topline,.brand,.chips,.title-row,.section-title,.scoreline,.metrics,.bar-row,.readings {
+  display:flex; align-items:center; gap:10px;
+}
+.topline,.title-row {justify-content:space-between; flex-wrap:wrap}
+.topline {padding-bottom:15px; border-bottom:1px solid #d9e3e8}
+.brand {font-size:19px; letter-spacing:-.6px; font-weight:750}
+.brand .logo {width:33px; height:33px}
+.brand small {color:#607382; font-size:14px; font-weight:500; letter-spacing:0;
+  border-left:1px solid #c9d5dd; padding-left:13px; margin-left:3px}
+.chips {font-size:13px; color:#526a78; flex-wrap:wrap}
+.online {color:#086c5c; font-weight:600; display:flex; align-items:center; gap:7px}
+.online:before {content:""; width:8px; height:8px; background:#0a997e; border-radius:50%}
+.title-row {margin:20px 0 3px}
+.headline {font-size:clamp(26px,3vw,34px);font-weight:730; letter-spacing:-1.2px; line-height:1.22}
+.subtext {font-size:14px; color:#536c7b; margin-top:5px}
+.section-title {font-weight:700; font-size:19px; letter-spacing:-.5px}
+.section-title .icon {width:22px;height:22px}
+.eyebrow {font-weight:650; font-size:11px; letter-spacing:1.35px; text-transform:uppercase}
+.forecast {border-radius:17px; background:linear-gradient(112deg,#102f3d,#104953);
+  color:#fff; padding:22px 25px 18px; position:relative; overflow:hidden}
+.forecast .eyebrow {color:#96e5d7}
+.sketch {position:absolute; right:0; top:0; width:40%; max-height:153px; pointer-events:none}
+.status {font-size:clamp(21px,2vw,26px); font-weight:670; letter-spacing:-.7px; margin:9px 0 6px}
+.scoreline {font-size:13px; color:#cce2e5; gap:13px; flex-wrap:wrap}
+.scoreline b {color:white;font-size:23px;letter-spacing:-.6px;line-height:1.2}
+.badge {font-size:12px; font-weight:650; color:#113744; background:#97e7d3; padding:4px 9px; border-radius:6px}
+.flag {background:#ffd694}
+.forecast-copy {position:relative;z-index:1}
+.readings {border-top:1px solid #ffffff33; margin-top:18px; padding-top:13px; gap:4px; flex-wrap:wrap; font-size:14px}
+.readings div {flex:1; min-width:84px; font-size:12px; color:#c1d8df}
+.readings strong {display:block; font-size:15px; color:white; font-weight:600}
+.note {font-size:13px;color:#c6dfe1;margin-top:13px}
+.bar-row {display:grid;grid-template-columns:115px 1fr 55px; margin-top:13px; font-size:14px}
+.track {height:10px; border-radius:4px; background:#edf2f4; overflow:hidden}
+.fill {height:100%;background:#108779;border-radius:4px}
+.bar-row b {font-variant-numeric:tabular-nums; text-align:right; font-weight:600}
+.footnote {font-size:13px; line-height:1.45; color:#526c79; margin-top:15px}
+.metrics {margin-top:15px; display:grid;grid-template-columns:repeat(5,1fr)}
+.metric {padding-left:19px;border-left:1px solid #dee7eb;color:#536c7b;font-size:13px}
+.metric:first-child {border:none;padding-left:0}
+.metric b {display:block; font-weight:680; font-size:23px; color:#162f3d; letter-spacing:-.5px}
+@media(max-width:960px){
+ .block-container {padding:1rem}
+ [data-testid="stForm"],.panel,.forecast {padding:16px}
+ .brand small {display:none}
+ .sketch {opacity:.27; width:36%}
+ .bar-row {grid-template-columns:100px 1fr 50px; font-size:13px}
+}
+@media(max-width:700px){
+ .metrics {grid-template-columns:repeat(2,1fr)}
+ .metric {border:0;padding:0}
+ .headline {letter-spacing:-.8px}
+ .chips {font-size:12px}
+ .topline {gap:8px}
+ .sketch {opacity:.25}
+}

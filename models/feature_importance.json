@@ -1,0 +1,72 @@
+{
+  "split": "validation",
+  "rows": 1500,
+  "baseline_ap": 0.16696356091415873,
+  "repeats": 20,
+  "seed": 42,
+  "features": [
+    {
+      "feature": "temperature_celsius",
+      "label": "Temperature",
+      "mean_drop": 0.0837461385864832,
+      "std": 0.023162315547481025,
+      "standardized_coefficient": 0.5530046936085379
+    },
+    {
+      "feature": "vibration_mm_s",
+      "label": "Vibration",
+      "mean_drop": 0.08143263545033255,
+      "std": 0.015445055432162683,
+      "standardized_coefficient": 0.4614274816332476
+    },
+    {
+      "feature": "machine_type",
+      "label": "Machine type",
+      "mean_drop": 0.0689046545887307,
+      "std": 0.02465819042495621,
+      "standardized_coefficient": null
+    },
+    {
+      "feature": "running_hours",
+      "label": "Running hours",
+      "mean_drop": 0.0565977104289017,
+      "std": 0.019968127539268007,
+      "standardized_coefficient": 0.3293040823735706
+    },
+    {
+      "feature": "motor_current_amps",
+      "label": "Motor current",
+      "mean_drop": 0.03815792339230148,
+      "std": 0.017809348006076,
+      "standardized_coefficient": 0.30760051759962437
+    },
+    {
+      "feature": "days_since_last_maintenance",
+      "label": "Days since service",
+      "mean_drop": 0.0075906888209718165,
+      "std": 0.00902777340915195,
+      "standardized_coefficient": 0.09928237901679078
+    },
+    {
+      "feature": "machine_age_years",
+      "label": "Machine age",
+      "mean_drop": 0.007268318311604427,
+      "std": 0.009107392702331745,
+      "standardized_coefficient": -0.15372508975918267
+    },
+    {
+      "feature": "daily_operating_hours",
+      "label": "Daily operating hours",
+      "mean_drop": 0.001538346377730372,
+      "std": 0.0032418652362222952,
+      "standardized_coefficient": 0.03269845021150446
+    },
+    {
+      "feature": "previous_failure_count",
+      "label": "Previous failures",
+      "mean_drop": -0.002168041290856448,
+      "std": 0.017627756466250404,
+      "standardized_coefficient": 0.1826185130722434
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "random_state": 42,
+  "splits": {
+    "train": {
+      "start": "2025-01-05",
+      "end": "2025-07-13",
+      "dates": 28,
+      "rows": 7000,
+      "non_failures": 6778,
+      "failures": 222,
+      "failure_rate": 0.031714285714285716
+    },
+    "validation": {
+      "start": "2025-07-20",
+      "end": "2025-08-24",
+      "dates": 6,
+      "rows": 1500,
+      "non_failures": 1453,
+      "failures": 47,
+      "failure_rate": 0.03133333333333333
+    },
+    "test": {
+      "start": "2025-08-31",
+      "end": "2025-10-05",
+      "dates": 6,
+      "rows": 1500,
+      "non_failures": 1455,
+      "failures": 45,
+      "failure_rate": 0.03
+    }
+  },
+  "selection_metric": "validation pr_auc (average precision)",
+  "threshold": 0.5,
+  "confusion_matrix_order": [
+    [
+      "TN",
+      "FP"
+    ],
+    [
+      "FN",
+      "TP"
+    ]
+  ],
+  "validation": {
+    "DummyClassifier": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pr_auc": 0.03133333333333333,
+      "roc_auc": 0.5,
+      "confusion_matrix": [
+        [
+          1453,
+          0
+        ],
+        [
+          47,
+          0
+        ]
+      ]
+    },
+    "LogisticRegression": {
+      "precision": 0.06329113924050633,
+      "recall": 0.6382978723404256,
+      "f1": 0.11516314779270634,
+      "pr_auc": 0.16696356091415873,
+      "roc_auc": 0.7611544713066144,
+      "confusion_matrix": [
+        [
+          1009,
+          444
+        ],
+        [
+          17,
+          30
+        ]
+      ]
+    },
+    "RandomForestClassifier": {
+      "precision": 0.10759493670886076,
+      "recall": 0.3617021276595745,
+      "f1": 0.16585365853658537,
+      "pr_auc": 0.0960701980611452,
+      "roc_auc": 0.6975882619964563,
+      "confusion_matrix": [
+        [
+          1312,
+          141
+        ],
+        [
+          30,
+          17
+        ]
+      ]
+    }
+  },
+  "best_model": "LogisticRegression",
+  "test": {
+    "precision": 0.06918238993710692,
+    "recall": 0.7333333333333333,
+    "f1": 0.12643678160919541,
+    "pr_auc": 0.16012319244689513,
+    "roc_auc": 0.7850782741504392,
+    "confusion_matrix": [
+      [
+        1011,
+        444
+      ],
+      [
+        12,
+        33
+      ]
+    ]
+  },
+  "sample_prediction": {
+    "features": {
+      "machine_type": "Flatlock Machine",
+      "machine_age_years": 6.04,
+      "running_hours": 14147.87,
+      "daily_operating_hours": 4.93,
+      "temperature_celsius": 40.2,
+      "vibration_mm_s": 1.78,
+      "motor_current_amps": 1.11,
+      "days_since_last_maintenance": 6,
+      "previous_failure_count": 4
+    },
+    "probability": 0.09714741236259335,
+    "class": 0
+  }
+}
